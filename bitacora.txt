@@ -1,15 +1,15 @@
 %%==================================================================%%
 %%                 Métodos de Desarrollo - Test de Git              %%
 %%==================================================================%%
-%% Alumno (Apellidos, Nombre):                                      %%
+%% Alumno (Apellidos, Nombre):   Alonso Laguillo, Diego             %%
 %%==================================================================%%
 
  Paso   Acción                       Notas
 ====== ============================ ================================
-1
-2
-3
-4
+1 git clone
+2 git checkout -b DatosPrueba
+3 -------- edit
+4 --------edit
 5 add + commit
 6 checkout master
 7 checkout -b Herramientas
@@ -23,3 +23,4 @@
 14 add + commit
 15 checkout Herramientas
 16 stash pop + add + commit
+
