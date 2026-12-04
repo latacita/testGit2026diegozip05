@@ -27,3 +27,7 @@
 18 merge Herramientas. Conflicto, recursiva. Se edita archivo con conflictos y add + commit
 19 merge DatosPersonales. Conflicto, recursiva. Se edita archivo con conflictos y add + commit
 20 ------edit
+21 tag FusionTerminada
+22 push origin master, error hago pull al remoto, arreglo el conflicto , hago add + commit y otra vez push origin master
+   push origin FusionTerminada
+23  add  + commit + push origin master
