@@ -23,4 +23,7 @@
 14 add + commit
 15 checkout Herramientas
 16 stash pop + add + commit
-
+17 checkout master
+18 merge Herramientas. Conflicto, recursiva. Se edita archivo con conflictos y add + commit
+19 merge DatosPersonales. Conflicto, recursiva. Se edita archivo con conflictos y add + commit
+20 ------edit
