@@ -6,3 +6,12 @@
 
  Paso   Acción                       Notas
 ====== ============================ ================================
+1
+2
+3
+4
+5 add + commit
+6 checkout master
+7 checkout -b Herramientas
+8 ------edit
+9 add + commit
