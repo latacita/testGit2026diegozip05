@@ -10,14 +10,16 @@
 2
 3
 4
-5
-6
-7
-8
-9
+5 add + commit
+6 checkout master
+7 checkout -b Herramientas
+8 ------edit
+9 add + commit
 10 ------edit
 11 stash + checkout master
 12 push -u origin DatosPersonales
 13 la primera fusion seria por fast-forward porque master no tiene algun commit que otra rama no tenga,
     la segunda fusion si que seria recursiva porque master tendria un commit que la otra rama no tiene
 14 add + commit
+15 checkout Herramientas
+16 stash pop + add + commit
